@@ -1,0 +1,4 @@
+{
+	"extends": "@automattic/calypso-typescript-config/js-package.json",
+	"exclude": [ "node_modules", "vitest.config.mjs" ]
+}
