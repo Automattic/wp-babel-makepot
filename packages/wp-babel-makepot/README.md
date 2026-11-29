@@ -19,11 +19,10 @@ docker run --init -it -v ~/path/to/source/files:/src -v ~/path/to/output:/build 
 
 ## Develop
 
-Locally (without docker)
+Locally (without docker), after `npm install` at the repository root:
 
 ```
-yarn install
-yarn run start "some/src/**/*.js{,x}" -- --ignore "**/node_modules/**,**/*.spec.js,**/*.test.js" --output "./strings.pot"
+npm start -- "some/src/**/*.js{,x}" --ignore "**/node_modules/**,**/*.spec.js,**/*.test.js" --output "./strings.pot"
 ```
 
 With Docker
