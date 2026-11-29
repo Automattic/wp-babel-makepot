@@ -1,24 +1,15 @@
-wp-babel-makepot
+# wp-babel-makepot
 
-Run babel makepot Running:
+Tools for extracting translatable strings from JavaScript into POT files for WordPress:
 
-```
-docker run --init -it -v ~/my/app/source:/src -v ~/my/potfiles:/build wp-babel-makepot
-```
+- [`@automattic/wp-babel-makepot`](packages/wp-babel-makepot): a CLI that compiles source files with Babel and writes the strings it finds to POT files.
+- [`@automattic/babel-plugin-i18n-calypso`](packages/babel-plugin-i18n-calypso): the Babel plugin it uses, which collects `translate()`, `__()` and related calls.
 
-Develop
+Both were developed in [wp-calypso](https://github.com/Automattic/wp-calypso) until November 2026 and moved here with their history. Calypso now extracts strings with `wp-oxc-makepot`.
 
-```
-git clone https://github.com:Automattic/wp-babel-makepot.git
-cd wp-babel-makepot
-docker build -t wp-babel-makepot .
-docker run --init -it -v ~/wp/calypso/client:/src -v ~/wp/calypso/potfiles:/build wp-babel-makepot
-```
-
-Locally (without docker)
+## Develop
 
 ```
-cd wp-babel-makepot
 npm install
-npm start "some/src/**/*.js{,x}" -- --ignore "**/node_modules/**,**/*.spec.js,**/*.test.js" --output "./strings.pot"
+npm test
 ```

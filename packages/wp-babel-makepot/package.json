@@ -2,13 +2,13 @@
 	"name": "@automattic/wp-babel-makepot",
 	"version": "1.2.0",
 	"description": "A utility for extracting translatable strings from JavaScript source.",
-	"bugs": "https://github.com/Automattic/wp-calypso/issues",
-	"homepage": "https://github.com/Automattic/wp-calypso",
+	"bugs": "https://github.com/Automattic/wp-babel-makepot/issues",
+	"homepage": "https://github.com/Automattic/wp-babel-makepot/tree/master/packages/wp-babel-makepot#readme",
 	"main": "index.js",
 	"author": "Automattic Inc.",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/Automattic/wp-calypso.git",
+		"url": "git+https://github.com/Automattic/wp-babel-makepot.git",
 		"directory": "packages/wp-babel-makepot"
 	},
 	"publishConfig": {
@@ -25,7 +25,7 @@
 		"test": "rm -rf test/output && vitest run"
 	},
 	"dependencies": {
-		"@automattic/babel-plugin-i18n-calypso": "workspace:^",
+		"@automattic/babel-plugin-i18n-calypso": "^1.2.0",
 		"@babel/core": "^7.29.7",
 		"@babel/plugin-proposal-decorators": "^7.29.7",
 		"@babel/preset-env": "^7.29.7",
@@ -36,9 +36,6 @@
 		"glob": "^7.2.3"
 	},
 	"devDependencies": {
-		"@automattic/calypso-eslint-config": "workspace:^",
-		"@automattic/calypso-typescript-config": "workspace:^",
-		"i18n-calypso": "workspace:^",
 		"react": "^18.3.1",
 		"rimraf": "^3.0.2",
 		"vite": "^8.3.7",

@@ -1,3 +1,3 @@
-import base from '../../test/packages/vitest.config.mjs';
+import { defineConfig } from 'vitest/config';
 
-export default base;
+export default defineConfig( { test: { globals: true, include: [ 'test/*.js' ] } } );
