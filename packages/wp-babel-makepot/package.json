@@ -1,0 +1,44 @@
+{
+	"name": "@automattic/wp-babel-makepot",
+	"version": "1.2.0",
+	"description": "A utility for extracting translatable strings from JavaScript source.",
+	"bugs": "https://github.com/Automattic/wp-babel-makepot/issues",
+	"homepage": "https://github.com/Automattic/wp-babel-makepot/tree/master/packages/wp-babel-makepot#readme",
+	"main": "index.js",
+	"author": "Automattic Inc.",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Automattic/wp-babel-makepot.git",
+		"directory": "packages/wp-babel-makepot"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"keywords": [
+		"makepot",
+		"calypso"
+	],
+	"license": "GPL-2.0-or-later",
+	"bin": "./cli.js",
+	"scripts": {
+		"start": "./cli.js",
+		"test": "rm -rf test/output && vitest run"
+	},
+	"dependencies": {
+		"@automattic/babel-plugin-i18n-calypso": "^1.2.0",
+		"@babel/core": "^7.29.7",
+		"@babel/plugin-proposal-decorators": "^7.29.7",
+		"@babel/preset-env": "^7.29.7",
+		"@babel/preset-react": "^7.29.7",
+		"@babel/preset-typescript": "^7.29.7",
+		"commander": "^5.1.0",
+		"gettext-parser": "^4.0.3",
+		"glob": "^7.2.3"
+	},
+	"devDependencies": {
+		"react": "^18.3.1",
+		"rimraf": "^3.0.2",
+		"vite": "^8.3.7",
+		"vitest": "^5.1.0"
+	}
+}

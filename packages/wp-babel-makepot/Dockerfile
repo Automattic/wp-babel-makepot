@@ -1,4 +1,4 @@
-FROM node:12.18.0
+FROM node:24.22.3
 
 # /src is where we expect source javascript to run our babel config over
 RUN mkdir /src
@@ -10,8 +10,11 @@ RUN mkdir /build
 COPY ./package.json /
 COPY ./package-lock.json /
 COPY ./index.js /
+COPY ./cli.js /
 COPY ./presets/ /presets/
-COPY ./bin/ /bin/
+COPY ./process-files.js /
+COPY ./worker.js /
+COPY ./utils/ /utils/
 RUN npm install
 
 # /src is user code lives, /build is pot file output

@@ -1,20 +1,14 @@
-/**
- * External dependencies
- */
 const path = require( 'path' );
-
-/**
- * Internal dependencies
- */
+const decoratorsPreset = require( './decorators' );
 const defaultPreset = require( './default' );
 
 /**
  * Extend babel base options.
- *
+ * @param   {Object} options         Babel options
  * @param   {Array}  options.presets Babel presets
  * @param   {Array}  options.plugins Babel plugins
  * @param   {...any} options.rest    Other babel options
- * @returns {object} Babel options object
+ * @returns {Object} Babel options object
  */
 const extendBaseOptions = ( { presets = [], plugins = [], ...rest } ) => ( {
 	code: false,
@@ -30,10 +24,12 @@ const extendBaseOptions = ( { presets = [], plugins = [], ...rest } ) => ( {
 			},
 		],
 	],
+	...rest,
 } );
 
 const presets = {
 	default: extendBaseOptions( defaultPreset ),
+	decorators: extendBaseOptions( decoratorsPreset ),
 };
 
 module.exports = presets;

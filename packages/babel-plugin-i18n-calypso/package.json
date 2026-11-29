@@ -1,0 +1,32 @@
+{
+	"name": "@automattic/babel-plugin-i18n-calypso",
+	"version": "1.2.0",
+	"description": "A Babel plugin to generate a POT file for translate calls.",
+	"main": "src/index.js",
+	"homepage": "https://github.com/Automattic/wp-babel-makepot/tree/master/packages/babel-plugin-i18n-calypso#readme",
+	"bugs": "https://github.com/Automattic/wp-babel-makepot/issues",
+	"dependencies": {
+		"gettext-parser": "^4.0.3"
+	},
+	"devDependencies": {
+		"vite": "^8.3.8",
+		"vitest": "^5.1.2"
+	},
+	"peerDependencies": {
+		"@babel/core": "^7.29.13"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Automattic/wp-babel-makepot.git",
+		"directory": "packages/babel-plugin-i18n-calypso"
+	},
+	"keywords": [],
+	"author": "Automattic Inc.",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"test": "vitest run"
+	}
+}

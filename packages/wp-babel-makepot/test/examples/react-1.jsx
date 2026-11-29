@@ -8,10 +8,12 @@ class Component extends React.Component {
 
 		return (
 			<div title={ translate( 'Prop string' ) }>
-				{ // translators: Extract from leading
-				translate( 'Child string', 'Child string plural', {
-					context: 'react',
-				} ) }
+				{
+					// translators: Extract from leading
+					translate( 'Child string', 'Child string plural', {
+						context: 'react',
+					} )
+				}
 			</div>
 		);
 	}
